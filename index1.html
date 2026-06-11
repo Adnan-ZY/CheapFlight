@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Awesome Store</title>
+    <!-- 1. Include Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Optional: Add a nice font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        /* Hide scrollbar for number input */
+        input[type="number"]::-webkit-inner-spin-button, input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <!-- Header -->
+    <div class="text-center mb-12">
+        <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight mb-4">
+            <span class="text-indigo-600"></span>
+        </h1>
+        <p class="text-lg text-gray-500">Fast, paginated, and cached from our .NET API</p>
+    </div>
+    
+    <!-- Search Bar -->
+    <div class="max-w-2xl mx-auto mb-10">
+        <div class="flex shadow-sm rounded-lg overflow-hidden focus-within:ring-2 focus-within:ring-indigo-500 focus-within:border-indigo-500 transition-all">
+            <input type="number" id="search-id-input" 
+                class="flex-grow px-5 py-4 text-gray-700 outline-none border-y border-l border-gray-300 rounded-l-lg" 
+                placeholder="Search product by ID..." min="1">
+            <button class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-4 font-semibold transition-colors duration-200 flex items-center" 
+                onclick="searchById()">
+                <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                Search
+            </button>
+            <button class="bg-red-50 text-red-600 hover:bg-red-100 border-y border-r border-red-200 px-6 py-4 font-semibold transition-colors duration-200 hidden" 
+                onclick="clearSearch()" id="clear-search-btn">
+                Clear
+            </button>
+        </div>
+    </div>
+
+    <!-- Top Bar: Record count & Page Jump (Hidden during Search) -->
+    <div id="top-bar" class="flex flex-col sm:flex-row justify-between items-center mb-8 p-4 bg-white rounded-xl shadow-sm border border-gray-100">
+        <div id="record-info" class="text-sm font-medium text-gray-500 mb-4 sm:mb-0">
+            Loading records...
+        </div>
+        
+        <div class="flex items-center space-x-3">
+            <label for="page-input" class="text-sm font-medium text-gray-600">Go to page:</label>
+            <input type="number" id="page-input" 
+                class="w-16 px-2 py-1.5 text-center text-sm border border-gray-300 rounded-md focus:ring-indigo-500 focus:border-indigo-500 outline-none" min="1">
+            <button class="bg-gray-100 hover:bg-gray-200 text-gray-800 px-3 py-1.5 rounded-md text-sm font-semibold transition-colors" 
+                onclick="jumpToPage()">Go</button>
+        </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div id="product-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Loading State -->
+        <div class="col-span-full flex flex-col items-center justify-center py-20">
+            <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-indigo-600 mb-4"></div>
+            <p class="text-gray-500 font-medium">Loading products from API...</p>
+        </div>
+    </div>
+
+    <!-- Pagination Controls (Hidden during Search) -->
+    <div id="bottom-bar" class="mt-12 flex justify-center">
+        <nav class="inline-flex rounded-md shadow-sm isolate" id="pagination-controls">
+            <!-- Buttons injected by JS -->
+        </nav>
+    </div>
+</div>
+
+<script>
+    const API_BASE_URL = 'https://localhost:7162/api/Products';
+    let currentPage = 1;
+    let totalPagesGlobal = 1;
+    const pageSize = 10;
+
+    // --- API CALLS ---
+    async function fetchProducts(page) {
+        try {
+            showLoading();
+            const response = await fetch(`${API_BASE_URL}?pageNumber=${page}&pageSize=${pageSize}`);
+            if (!response.ok) throw new Error('Network error');
+            
+            const result = await response.json(); 
+            const productListDiv = document.getElementById('product-list');
+            productListDiv.innerHTML = ''; 
+            totalPagesGlobal = result.totalPages;
+
+            result.data.forEach(product => {
+                productListDiv.innerHTML += createProductCard(product);
+            });
+
+            updateRecordInfo(result.pageNumber, result.totalRecords);
+            renderPagination(result.pageNumber, result.totalPages);
+
+            document.getElementById('page-input').value = result.pageNumber;
+            document.getElementById('page-input').max = result.totalPages;
+
+        } catch (error) {
+            showError("Failed to load products. Is the API running?");
+        }
+    }
+
+    async function searchById() {
+        const id = document.getElementById('search-id-input').value;
+        if (!id) return;
+
+        try {
+            showLoading();
+            const response = await fetch(`${API_BASE_URL}/${id}`);
+            const productListDiv = document.getElementById('product-list');
+            
+            if (response.status === 404) {
+                productListDiv.innerHTML = `
+                    <div class="col-span-full bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-md shadow-sm">
+                        <div class="flex items-center">
+                            <span class="text-yellow-700 font-medium text-lg">⚠️ Product with ID <b>${id}</b> was not found.</span>
+                        </div>
+                    </div>`;
+                toggleUIForSearch(true);
+                return;
+            }
+
+            if (!response.ok) throw new Error('Network error');
+
+            const product = await response.json();
+            productListDiv.innerHTML = createProductCard(product, true);
+            toggleUIForSearch(true);
+
+        } catch (error) {
+            showError("Failed to search product.");
+        }
+    }
+
+    // --- HTML GENERATORS ---
+    function createProductCard(product, center = false) {
+        // If center is true (Search result), make it take full width but max-width constrained
+        const wrapperClass = center ? "col-span-full max-w-2xl mx-auto w-full ring-2 ring-indigo-500" : "";
+        
+        return `
+            <div class="${wrapperClass} bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col overflow-hidden group">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-gray-100 text-gray-600">
+                            ID: ${product.id}
+                        </span>
+                        <span class="text-xs font-medium text-gray-400">In Stock</span>
+                    </div>
+                    <h5 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-indigo-600 transition-colors">${product.name}</h5>
+                    <h6 class="text-3xl font-extrabold text-indigo-600 mb-4">$${product.price}</h6>
+                    <p class="text-gray-500 text-sm leading-relaxed">${product.description}</p>
+                </div>
+                <div class="px-6 py-4 bg-gray-50 border-t border-gray-100 mt-auto flex justify-between items-center">
+                    <span class="text-xs text-gray-400">Added: ${new Date(product.createdAt).toLocaleDateString()}</span>
+                    <button class="text-sm font-semibold text-indigo-600 hover:text-indigo-800">View Details &rarr;</button>
+                </div>
+            </div>
+        `;
+    }
+
+    // --- UI HELPERS ---
+    function clearSearch() {
+        document.getElementById('search-id-input').value = '';
+        toggleUIForSearch(false);
+        fetchProducts(currentPage);
+    }
+
+    function toggleUIForSearch(isSearching) {
+        document.getElementById('top-bar').style.display = isSearching ? 'none' : 'flex';
+        document.getElementById('bottom-bar').style.display = isSearching ? 'none' : 'flex';
+        document.getElementById('clear-search-btn').style.display = isSearching ? 'block' : 'none';
+        
+        // Fix grid layout for search results
+        const grid = document.getElementById('product-list');
+        if (isSearching) {
+            grid.classList.remove('sm:grid-cols-2', 'lg:grid-cols-3');
+        } else {
+            grid.classList.add('sm:grid-cols-2', 'lg:grid-cols-3');
+        }
+    }
+
+    function showLoading() {
+        document.getElementById('product-list').innerHTML = `
+            <div class="col-span-full flex flex-col items-center justify-center py-20">
+                <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-indigo-600 mb-4"></div>
+                <p class="text-gray-500 font-medium animate-pulse">Fetching from API...</p>
+            </div>`;
+    }
+
+    function showError(message) {
+        document.getElementById('product-list').innerHTML = `
+            <div class="col-span-full bg-red-50 border-l-4 border-red-500 p-6 rounded-md shadow-sm">
+                <p class="text-red-700 font-medium">${message}</p>
+            </div>`;
+    }
+
+    function updateRecordInfo(current, totalRecords) {
+        const startRecord = ((current - 1) * pageSize) + 1;
+        let endRecord = current * pageSize;
+        if (endRecord > totalRecords) endRecord = totalRecords;
+        document.getElementById('record-info').innerHTML = `Showing <span class="font-bold text-gray-900">${startRecord}</span> to <span class="font-bold text-gray-900">${endRecord}</span> of <span class="font-bold text-gray-900">${totalRecords}</span> results`;
+    }
+
+    function renderPagination(current, total) {
+        const div = document.getElementById('pagination-controls');
+        const btnClass = "relative inline-flex items-center px-4 py-2 text-sm font-semibold text-gray-900 ring-1 ring-inset ring-gray-300 hover:bg-gray-50 focus:z-20 focus:outline-offset-0 transition-colors";
+        const disabledClass = "opacity-50 cursor-not-allowed pointer-events-none";
+        
+        div.innerHTML = `
+            <button onclick="changePage(${current - 1})" class="${btnClass} rounded-l-md ${current === 1 ? disabledClass : ''}">
+                &larr; Previous
+            </button>
+            <span class="relative inline-flex items-center px-4 py-2 text-sm font-semibold text-indigo-600 bg-indigo-50 ring-1 ring-inset ring-indigo-600 focus:z-20 focus:outline-offset-0">
+                Page ${current} of ${total}
+            </span>
+            <button onclick="changePage(${current + 1})" class="${btnClass} rounded-r-md ${current === total ? disabledClass : ''}">
+                Next &rarr;
+            </button>
+        `;
+    }
+
+    function changePage(newPage) {
+        if (newPage >= 1 && newPage <= totalPagesGlobal) {
+            currentPage = newPage;
+            fetchProducts(currentPage);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    }
+
+    function jumpToPage() {
+        const targetPage = parseInt(document.getElementById('page-input').value);
+        if (isNaN(targetPage) || targetPage < 1 || targetPage > totalPagesGlobal) {
+            alert(`Please enter a valid page number between 1 and ${totalPagesGlobal}`);
+            document.getElementById('page-input').value = currentPage;
+        } else {
+            changePage(targetPage);
+        }
+    }
+
+    // Startup
+    fetchProducts(currentPage);
+</script>
+
+</body>
+</html>

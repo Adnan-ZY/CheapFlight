@@ -1,0 +1,1487 @@
+2026-04-01 10:11:32.749 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 10:11:32.791 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 10:11:32.793 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 10:11:32.795 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 10:12:26.769 +05:00 [INF] [ReqId: 0HNKFLL200UK4:00000001] HTTP GET /api/Flights/search responded 400 in 82.4032 ms
+
+2026-04-01 10:13:02.393 +05:00 [ERR] [ReqId: 0HNKFLL200UK4:00000002] A critical server error occurred: No such host is known. (api.duffel.com:443)
+System.Net.Http.HttpRequestException: No such host is known. (api.duffel.com:443)
+ ---> System.Net.Sockets.SocketException (11001): No such host is known.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|115_0(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Template.Infrastructure.ExternalClients.DuffelFlightClient.SearchFlightsAsync(FlightSearchRequest request) in C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\Template.Infrastructure\ExternalClients\DuffelFlightClient.cs:line 57
+   at Template.Application.Services.FlightAggregatorService.SearchFlightsAsync(FlightSearchRequest request) in C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\Template.Application\Services\FlightAggregatorService.cs:line 23
+   at Template.Api.Controllers.FlightsController.Search(FlightSearchRequest request) in C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api\Controllers\FlightsController.cs:line 27
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+
+2026-04-01 10:13:02.446 +05:00 [ERR] [ReqId: 0HNKFLL200UK4:00000002] HTTP GET /api/Flights/search responded 500 in 9151.3168 ms
+
+2026-04-01 10:13:47.703 +05:00 [ERR] [ReqId: 0HNKFLL200UK4:00000003] A critical server error occurred: No such host is known. (api.duffel.com:443)
+System.Net.Http.HttpRequestException: No such host is known. (api.duffel.com:443)
+ ---> System.Net.Sockets.SocketException (11001): No such host is known.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Template.Infrastructure.ExternalClients.DuffelFlightClient.SearchFlightsAsync(FlightSearchRequest request) in C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\Template.Infrastructure\ExternalClients\DuffelFlightClient.cs:line 57
+   at Template.Application.Services.FlightAggregatorService.SearchFlightsAsync(FlightSearchRequest request) in C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\Template.Application\Services\FlightAggregatorService.cs:line 23
+   at Template.Api.Controllers.FlightsController.Search(FlightSearchRequest request) in C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api\Controllers\FlightsController.cs:line 27
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+
+2026-04-01 10:13:47.718 +05:00 [ERR] [ReqId: 0HNKFLL200UK4:00000003] HTTP GET /api/Flights/search responded 500 in 11139.7462 ms
+
+2026-04-01 10:20:51.794 +05:00 [INF] [ReqId: 0HNKFLL200UK8:00000001] HTTP GET /api/Flights/search responded 200 in 6321.3444 ms
+
+2026-04-01 10:29:14.762 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 10:33:42.178 +05:00 [WRN] [ReqId: ] No store type was specified for the decimal property 'LastKnownPrice' on entity type 'PriceAlert'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-04-01 10:33:42.218 +05:00 [WRN] [ReqId: ] No store type was specified for the decimal property 'TargetPrice' on entity type 'PriceAlert'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-04-01 10:33:52.390 +05:00 [WRN] [ReqId: ] No store type was specified for the decimal property 'LastKnownPrice' on entity type 'PriceAlert'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-04-01 10:33:52.431 +05:00 [WRN] [ReqId: ] No store type was specified for the decimal property 'TargetPrice' on entity type 'PriceAlert'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-04-01 10:45:47.873 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 10:45:47.917 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 10:45:47.920 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 10:45:47.922 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 10:46:58.999 +05:00 [WRN] [ReqId: 0HNKFM8BBJQQH:00000001] No store type was specified for the decimal property 'LastKnownPrice' on entity type 'PriceAlert'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-04-01 10:46:59.005 +05:00 [WRN] [ReqId: 0HNKFM8BBJQQH:00000001] No store type was specified for the decimal property 'TargetPrice' on entity type 'PriceAlert'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-04-01 10:46:59.958 +05:00 [INF] [ReqId: 0HNKFM8BBJQQH:00000001] HTTP POST /api/auth/register responded 200 in 1761.4295 ms
+
+2026-04-01 10:48:40.957 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 11:00:32.077 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 11:00:32.118 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 11:00:32.121 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 11:00:32.123 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 11:00:37.149 +05:00 [WRN] [ReqId: 0HNKFMFV75SN8:00000001] No store type was specified for the decimal property 'LastKnownPrice' on entity type 'PriceAlert'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-04-01 11:00:37.156 +05:00 [WRN] [ReqId: 0HNKFMFV75SN8:00000001] No store type was specified for the decimal property 'TargetPrice' on entity type 'PriceAlert'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-04-01 11:00:37.909 +05:00 [INF] [ReqId: 0HNKFMFV75SN8:00000001] HTTP POST /api/auth/login responded 401 in 1457.4658 ms
+
+2026-04-01 11:01:25.743 +05:00 [INF] [ReqId: 0HNKFMFV75SN8:00000002] HTTP POST /api/auth/login responded 401 in 27.8160 ms
+
+2026-04-01 11:02:17.950 +05:00 [INF] [ReqId: 0HNKFMFV75SN8:00000003] HTTP POST /api/auth/register responded 200 in 266.3203 ms
+
+2026-04-01 11:02:25.512 +05:00 [INF] [ReqId: 0HNKFMFV75SN8:00000004] HTTP POST /api/auth/login responded 401 in 2.9089 ms
+
+2026-04-01 11:04:09.451 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 11:09:49.112 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 11:09:49.154 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 11:09:49.156 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 11:09:49.159 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 11:09:54.235 +05:00 [WRN] [ReqId: 0HNKFML57V4N2:00000001] No store type was specified for the decimal property 'LastKnownPrice' on entity type 'PriceAlert'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-04-01 11:09:54.241 +05:00 [WRN] [ReqId: 0HNKFML57V4N2:00000001] No store type was specified for the decimal property 'TargetPrice' on entity type 'PriceAlert'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-04-01 11:09:55.083 +05:00 [INF] [ReqId: 0HNKFML57V4N2:00000001] HTTP POST /api/auth/register responded 200 in 1544.0467 ms
+
+2026-04-01 11:10:05.009 +05:00 [ERR] [ReqId: 0HNKFML57V4N2:00000002] A critical server error occurred: IDX10720: Unable to create KeyedHashAlgorithm for algorithm 'http://www.w3.org/2001/04/xmldsig-more#hmac-sha512', the key size must be greater than: '512' bits, key has '392' bits. (Parameter 'keyBytes')
+System.ArgumentOutOfRangeException: IDX10720: Unable to create KeyedHashAlgorithm for algorithm 'http://www.w3.org/2001/04/xmldsig-more#hmac-sha512', the key size must be greater than: '512' bits, key has '392' bits. (Parameter 'keyBytes')
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.ValidateKeySize(Byte[] keyBytes, String algorithm, Int32 expectedNumberOfBytes)
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.CreateKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.CreateKeyedHashAlgorithm()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.CreateInstance()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.Allocate()
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.GetKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.Sign(Byte[] input)
+   at Microsoft.IdentityModel.JsonWebTokens.JwtTokenUtilities.CreateEncodedSignature(String input, SigningCredentials signingCredentials)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.CreateJwtSecurityTokenPrivate(String issuer, String audience, IList`1 audiences, ClaimsIdentity subject, Nullable`1 notBefore, Nullable`1 expires, Nullable`1 issuedAt, SigningCredentials signingCredentials, EncryptingCredentials encryptingCredentials, IDictionary`2 claimCollection, String tokenType, IDictionary`2 additionalHeaderClaims, IDictionary`2 additionalInnerHeaderClaims)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.CreateToken(SecurityTokenDescriptor tokenDescriptor)
+   at Template.Infrastructure.Services.TokenService.CreateToken(User user) in C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\Template.Infrastructure\Services\TokenService.cs:line 44
+   at Template.Api.Controllers.AuthController.Login(LoginRequest request) in C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api\Controllers\AuthController.cs:line 57
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+
+2026-04-01 11:10:05.049 +05:00 [ERR] [ReqId: 0HNKFML57V4N2:00000002] HTTP POST /api/auth/login responded 500 in 175.0072 ms
+
+2026-04-01 11:11:37.378 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 11:13:01.531 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 11:13:01.573 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 11:13:01.576 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 11:13:01.579 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 11:13:24.893 +05:00 [WRN] [ReqId: 0HNKFMN410OPL:00000001] No store type was specified for the decimal property 'LastKnownPrice' on entity type 'PriceAlert'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-04-01 11:13:24.900 +05:00 [WRN] [ReqId: 0HNKFMN410OPL:00000001] No store type was specified for the decimal property 'TargetPrice' on entity type 'PriceAlert'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-04-01 11:13:25.750 +05:00 [INF] [ReqId: 0HNKFMN410OPL:00000001] HTTP POST /api/auth/register responded 200 in 1545.9858 ms
+
+2026-04-01 11:13:31.480 +05:00 [INF] [ReqId: 0HNKFMN410OPL:00000002] HTTP POST /api/auth/login responded 200 in 114.9520 ms
+
+2026-04-01 11:21:09.213 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 11:23:20.756 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 11:23:20.798 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 11:23:20.801 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 11:23:20.803 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 11:23:24.221 +05:00 [INF] [ReqId: 0HNKFMSMQNTSG:00000001] HTTP GET /api/auth/me responded 401 in 55.3611 ms
+
+2026-04-01 11:25:47.245 +05:00 [INF] [ReqId: 0HNKFMSMQNTSI:00000001] HTTP GET /api/auth/me responded 401 in 63.4432 ms
+
+2026-04-01 11:25:58.792 +05:00 [WRN] [ReqId: 0HNKFMSMQNTSI:00000002] No store type was specified for the decimal property 'LastKnownPrice' on entity type 'PriceAlert'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-04-01 11:25:58.797 +05:00 [WRN] [ReqId: 0HNKFMSMQNTSI:00000002] No store type was specified for the decimal property 'TargetPrice' on entity type 'PriceAlert'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-04-01 11:25:59.553 +05:00 [INF] [ReqId: 0HNKFMSMQNTSI:00000002] HTTP POST /api/auth/login responded 200 in 1457.5383 ms
+
+2026-04-01 11:26:37.937 +05:00 [INF] [ReqId: 0HNKFMSMQNTSI:00000003] HTTP GET /api/auth/me responded 401 in 6.5866 ms
+
+2026-04-01 11:28:37.277 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 11:28:51.831 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 11:28:51.871 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 11:28:51.873 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 11:28:51.875 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 11:29:00.990 +05:00 [WRN] [ReqId: 0HNKFMVR0IP7A:00000001] No store type was specified for the decimal property 'LastKnownPrice' on entity type 'PriceAlert'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-04-01 11:29:00.996 +05:00 [WRN] [ReqId: 0HNKFMVR0IP7A:00000001] No store type was specified for the decimal property 'TargetPrice' on entity type 'PriceAlert'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-04-01 11:29:01.714 +05:00 [INF] [ReqId: 0HNKFMVR0IP7A:00000001] HTTP POST /api/auth/login responded 200 in 1395.8695 ms
+
+2026-04-01 11:29:12.264 +05:00 [INF] [ReqId: 0HNKFMVR0IP7A:00000002] HTTP GET /api/auth/me responded 200 in 157.9976 ms
+
+2026-04-01 11:33:32.565 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 12:05:09.924 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 12:05:09.964 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 12:05:09.966 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 12:05:09.969 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 12:05:13.104 +05:00 [INF] [ReqId: 0HNKFNK24AM0H:00000001] HTTP POST /api/auth/login responded 200 in 1418.3545 ms
+
+2026-04-01 12:05:16.632 +05:00 [INF] [ReqId: 0HNKFNK24AM0H:00000002] HTTP POST /api/auth/login responded 200 in 37.2468 ms
+
+2026-04-01 12:05:30.319 +05:00 [INF] [ReqId: 0HNKFNK24AM0H:00000003] HTTP GET /api/auth/me responded 200 in 187.9007 ms
+
+2026-04-01 12:06:32.985 +05:00 [INF] [ReqId: 0HNKFNK24AM0J:00000001] HTTP POST /api/pricealerts responded 201 in 202.4237 ms
+
+2026-04-01 12:07:04.459 +05:00 [INF] [ReqId: 0HNKFNK24AM0J:00000002] HTTP GET /api/pricealerts responded 200 in 36.8611 ms
+
+2026-04-01 12:07:48.801 +05:00 [INF] [ReqId: 0HNKFNK24AM0J:00000003] HTTP DELETE /api/pricealerts/00cd3f2-e9ca-49e0-b222-c97a0b68b18b responded 400 in 36.9485 ms
+
+2026-04-01 12:08:15.899 +05:00 [INF] [ReqId: 0HNKFNK24AM0J:00000004] HTTP DELETE /api/pricealerts/100cd3f2-e9ca-49e0-b222-c97a0b68b18b responded 204 in 36.0381 ms
+
+2026-04-01 12:09:41.520 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 12:36:21.506 +05:00 [INF] [ReqId: ] FlightCheckWorker starting up.
+
+2026-04-01 12:36:21.548 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:36:21.5467109+05:00"
+
+2026-04-01 12:36:21.557 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 12:36:21.559 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 12:36:21.561 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 12:36:21.563 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 12:36:22.734 +05:00 [INF] [ReqId: ] Found 0 price alerts to check.
+
+2026-04-01 12:36:22.740 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:36:52.755 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:36:52.7551302+05:00"
+
+2026-04-01 12:36:52.781 +05:00 [INF] [ReqId: ] Found 0 price alerts to check.
+
+2026-04-01 12:36:52.784 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:37:08.224 +05:00 [INF] [ReqId: 0HNKFO5T5MOUU:00000001] HTTP POST /api/auth/login responded 200 in 435.3241 ms
+
+2026-04-01 12:37:22.794 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:37:22.7943049+05:00"
+
+2026-04-01 12:37:22.800 +05:00 [INF] [ReqId: ] Found 0 price alerts to check.
+
+2026-04-01 12:37:22.803 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:37:39.399 +05:00 [INF] [ReqId: 0HNKFO5T5MOUU:00000002] HTTP POST /api/pricealerts responded 201 in 234.1830 ms
+
+2026-04-01 12:37:52.809 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:37:52.8094716+05:00"
+
+2026-04-01 12:37:52.816 +05:00 [INF] [ReqId: ] Found 1 price alerts to check.
+
+2026-04-01 12:37:52.818 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:37:53.732 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:38:23.744 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:38:23.7442773+05:00"
+
+2026-04-01 12:38:23.750 +05:00 [INF] [ReqId: ] Found 1 price alerts to check.
+
+2026-04-01 12:38:23.753 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:38:24.415 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:38:54.424 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:38:54.4249298+05:00"
+
+2026-04-01 12:38:54.430 +05:00 [INF] [ReqId: ] Found 1 price alerts to check.
+
+2026-04-01 12:38:54.433 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:38:54.857 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:39:24.873 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:39:24.8733391+05:00"
+
+2026-04-01 12:39:24.879 +05:00 [INF] [ReqId: ] Found 1 price alerts to check.
+
+2026-04-01 12:39:24.882 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:39:25.327 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:39:32.970 +05:00 [INF] [ReqId: 0HNKFO5T5MOV0:00000001] HTTP POST /api/pricealerts responded 201 in 15.5124 ms
+
+2026-04-01 12:39:55.334 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:39:55.3340948+05:00"
+
+2026-04-01 12:39:55.339 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:39:55.342 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:39:55.800 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:39:56.219 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:40:26.226 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:40:26.2264082+05:00"
+
+2026-04-01 12:40:26.232 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:40:26.235 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:40:26.899 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:40:27.321 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:40:57.332 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:40:57.3328179+05:00"
+
+2026-04-01 12:40:57.338 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:40:57.340 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:40:57.783 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:40:58.223 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:41:28.238 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:41:28.2384342+05:00"
+
+2026-04-01 12:41:28.244 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:41:28.247 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:41:28.696 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:41:29.133 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:41:41.211 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 12:41:52.183 +05:00 [INF] [ReqId: ] FlightCheckWorker starting up.
+
+2026-04-01 12:41:52.224 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:41:52.2232049+05:00"
+
+2026-04-01 12:41:52.233 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 12:41:52.236 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 12:41:52.237 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 12:41:52.238 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 12:41:52.346 +05:00 [ERR] [ReqId: ] BackgroundService failed
+System.InvalidOperationException: Duffel API key is not configured.
+   at Template.Infrastructure.ExternalClients.DuffelFlightClient..ctor(HttpClient httpClient, IConfiguration configuration) in C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\Template.Infrastructure\ExternalClients\DuffelFlightClient.cs:line 21
+   at lambda_method8(Closure, IServiceProvider, Object[])
+   at Microsoft.Extensions.Http.DefaultTypedHttpClientFactory`1.CreateClient(HttpClient httpClient)
+   at Microsoft.Extensions.DependencyInjection.HttpClientBuilderExtensions.AddTransientHelper[TClient,TImplementation](IServiceProvider s, IHttpClientBuilder builder)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitDisposeCache(ServiceCallSite transientCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at Template.Infrastructure.BackgroundServices.FlightCheckWorker.CheckFlightPrices(CancellationToken stoppingToken) in C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\Template.Infrastructure\BackgroundServices\FlightCheckWorker.cs:line 46
+   at Template.Infrastructure.BackgroundServices.FlightCheckWorker.ExecuteAsync(CancellationToken stoppingToken) in C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\Template.Infrastructure\BackgroundServices\FlightCheckWorker.cs:line 33
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+
+2026-04-01 12:41:52.369 +05:00 [FTL] [ReqId: ] The HostOptions.BackgroundServiceExceptionBehavior is configured to StopHost. A BackgroundService has thrown an unhandled exception, and the IHost instance is stopping. To avoid this behavior, configure this to Ignore; however the BackgroundService will not be restarted.
+System.InvalidOperationException: Duffel API key is not configured.
+   at Template.Infrastructure.ExternalClients.DuffelFlightClient..ctor(HttpClient httpClient, IConfiguration configuration) in C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\Template.Infrastructure\ExternalClients\DuffelFlightClient.cs:line 21
+   at lambda_method8(Closure, IServiceProvider, Object[])
+   at Microsoft.Extensions.Http.DefaultTypedHttpClientFactory`1.CreateClient(HttpClient httpClient)
+   at Microsoft.Extensions.DependencyInjection.HttpClientBuilderExtensions.AddTransientHelper[TClient,TImplementation](IServiceProvider s, IHttpClientBuilder builder)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitDisposeCache(ServiceCallSite transientCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitConstructor(ConstructorCallSite constructorCallSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at Template.Infrastructure.BackgroundServices.FlightCheckWorker.CheckFlightPrices(CancellationToken stoppingToken) in C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\Template.Infrastructure\BackgroundServices\FlightCheckWorker.cs:line 46
+   at Template.Infrastructure.BackgroundServices.FlightCheckWorker.ExecuteAsync(CancellationToken stoppingToken) in C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\Template.Infrastructure\BackgroundServices\FlightCheckWorker.cs:line 33
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+
+2026-04-01 12:41:52.375 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 12:43:30.018 +05:00 [INF] [ReqId: ] FlightCheckWorker starting up.
+
+2026-04-01 12:43:30.060 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:43:30.0586665+05:00"
+
+2026-04-01 12:43:30.068 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 12:43:30.071 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 12:43:30.073 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 12:43:30.075 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 12:43:31.216 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:43:31.221 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:43:32.154 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:43:32.599 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:44:02.609 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:44:02.6092149+05:00"
+
+2026-04-01 12:44:02.633 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:44:02.636 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:44:03.076 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:44:03.522 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:44:33.536 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:44:33.5362327+05:00"
+
+2026-04-01 12:44:33.618 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:44:33.621 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:44:34.064 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:44:34.499 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:44:46.917 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 12:44:58.352 +05:00 [INF] [ReqId: ] FlightCheckWorker starting up.
+
+2026-04-01 12:44:58.394 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:44:58.3931931+05:00"
+
+2026-04-01 12:44:58.403 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 12:44:58.406 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 12:44:58.407 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 12:44:58.409 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 12:44:59.557 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:44:59.560 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:45:00.316 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:45:00.755 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:45:29.071 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 12:45:41.351 +05:00 [INF] [ReqId: ] FlightCheckWorker starting up.
+
+2026-04-01 12:45:41.392 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:45:41.3912767+05:00"
+
+2026-04-01 12:45:41.401 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 12:45:41.404 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 12:45:41.406 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 12:45:41.407 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 12:45:42.560 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:45:42.564 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:45:43.335 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:45:43.773 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:45:45.749 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 12:46:09.260 +05:00 [INF] [ReqId: ] FlightCheckWorker starting up.
+
+2026-04-01 12:46:09.303 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:46:09.3023314+05:00"
+
+2026-04-01 12:46:09.313 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 12:46:09.315 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 12:46:09.317 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 12:46:09.319 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 12:46:10.537 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:46:10.540 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:46:11.310 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:46:11.751 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:46:41.757 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:46:41.7577715+05:00"
+
+2026-04-01 12:46:41.782 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:46:41.785 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:46:42.203 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:46:42.639 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:46:50.780 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 12:47:12.661 +05:00 [INF] [ReqId: ] FlightCheckWorker starting up.
+
+2026-04-01 12:47:12.703 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:47:12.7020104+05:00"
+
+2026-04-01 12:47:12.712 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 12:47:12.714 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 12:47:12.716 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 12:47:12.718 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 12:47:13.951 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:47:13.954 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:47:14.714 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:47:15.151 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:47:45.169 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:47:45.1689619+05:00"
+
+2026-04-01 12:47:45.516 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:47:45.526 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:47:45.975 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:47:46.476 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:47:52.597 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 12:48:19.901 +05:00 [INF] [ReqId: ] FlightCheckWorker starting up.
+
+2026-04-01 12:48:19.946 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:48:19.9453393+05:00"
+
+2026-04-01 12:48:19.957 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 12:48:19.959 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 12:48:19.960 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 12:48:19.961 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\cheapflight\template-webapi\template.api
+
+2026-04-01 12:48:21.178 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:48:21.180 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:48:21.943 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:48:22.393 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:48:52.396 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:48:52.3963637+05:00"
+
+2026-04-01 12:48:52.421 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:48:52.424 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:48:52.862 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:48:53.278 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:49:23.296 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:49:23.2962922+05:00"
+
+2026-04-01 12:49:23.377 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:49:23.380 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:49:23.815 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:49:24.232 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:49:54.249 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:49:54.2490082+05:00"
+
+2026-04-01 12:49:54.254 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:49:54.256 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:49:54.680 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:49:55.121 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:50:25.130 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:50:25.1308302+05:00"
+
+2026-04-01 12:50:25.136 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:50:25.138 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:50:25.805 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:50:26.256 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:50:56.273 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:50:56.2736282+05:00"
+
+2026-04-01 12:50:56.278 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:50:56.281 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:50:56.697 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:50:57.137 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:51:27.139 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:51:27.1393401+05:00"
+
+2026-04-01 12:51:27.144 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:51:27.146 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:51:27.592 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:51:28.054 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:51:58.058 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:51:58.0587011+05:00"
+
+2026-04-01 12:51:58.064 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:51:58.066 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:51:58.513 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:51:58.931 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:51:59.943 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 12:53:14.981 +05:00 [INF] [ReqId: ] FlightCheckWorker starting up.
+
+2026-04-01 12:53:15.023 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:53:15.0220655+05:00"
+
+2026-04-01 12:53:15.033 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 12:53:15.035 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 12:53:15.036 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 12:53:15.038 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\cheapflight\template-webapi\template.api
+
+2026-04-01 12:53:16.220 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:53:16.222 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:53:18.450 +05:00 [ERR] [ReqId: ] BackgroundService failed
+System.FormatException: Unrecognized Guid format.
+   at System.Guid.GuidResult.SetFailure(ParseFailure failureKind)
+   at System.Guid.TryParseGuid[TChar](ReadOnlySpan`1 guidString, GuidResult& result)
+   at System.Guid.Parse(ReadOnlySpan`1 input)
+   at System.Guid.Parse(String input)
+   at Template.Infrastructure.ExternalClients.DuffelFlightClient.<>c__DisplayClass2_0.<SearchFlightsAsync>b__0(JsonElement offer) in C:\Users\MAdnan\Desktop\api\cheapflight\template-webapi\Template.Infrastructure\ExternalClients\DuffelFlightClient.cs:line 64
+   at System.Linq.Enumerable.IEnumerableSelectIterator`2.ToArray()
+   at System.Linq.Enumerable.OrderedIterator`2.MoveNext()
+   at System.Linq.Enumerable.OrderedIterator`2.TryGetFirst(Boolean& found)
+   at System.Linq.Enumerable.FirstOrDefault[TSource](IEnumerable`1 source)
+   at Template.Infrastructure.BackgroundServices.FlightCheckWorker.CheckFlightPrices(CancellationToken stoppingToken) in C:\Users\MAdnan\Desktop\api\cheapflight\template-webapi\Template.Infrastructure\BackgroundServices\FlightCheckWorker.cs:line 67
+   at Template.Infrastructure.BackgroundServices.FlightCheckWorker.ExecuteAsync(CancellationToken stoppingToken) in C:\Users\MAdnan\Desktop\api\cheapflight\template-webapi\Template.Infrastructure\BackgroundServices\FlightCheckWorker.cs:line 33
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+
+2026-04-01 12:53:18.473 +05:00 [FTL] [ReqId: ] The HostOptions.BackgroundServiceExceptionBehavior is configured to StopHost. A BackgroundService has thrown an unhandled exception, and the IHost instance is stopping. To avoid this behavior, configure this to Ignore; however the BackgroundService will not be restarted.
+System.FormatException: Unrecognized Guid format.
+   at System.Guid.GuidResult.SetFailure(ParseFailure failureKind)
+   at System.Guid.TryParseGuid[TChar](ReadOnlySpan`1 guidString, GuidResult& result)
+   at System.Guid.Parse(ReadOnlySpan`1 input)
+   at System.Guid.Parse(String input)
+   at Template.Infrastructure.ExternalClients.DuffelFlightClient.<>c__DisplayClass2_0.<SearchFlightsAsync>b__0(JsonElement offer) in C:\Users\MAdnan\Desktop\api\cheapflight\template-webapi\Template.Infrastructure\ExternalClients\DuffelFlightClient.cs:line 64
+   at System.Linq.Enumerable.IEnumerableSelectIterator`2.ToArray()
+   at System.Linq.Enumerable.OrderedIterator`2.MoveNext()
+   at System.Linq.Enumerable.OrderedIterator`2.TryGetFirst(Boolean& found)
+   at System.Linq.Enumerable.FirstOrDefault[TSource](IEnumerable`1 source)
+   at Template.Infrastructure.BackgroundServices.FlightCheckWorker.CheckFlightPrices(CancellationToken stoppingToken) in C:\Users\MAdnan\Desktop\api\cheapflight\template-webapi\Template.Infrastructure\BackgroundServices\FlightCheckWorker.cs:line 67
+   at Template.Infrastructure.BackgroundServices.FlightCheckWorker.ExecuteAsync(CancellationToken stoppingToken) in C:\Users\MAdnan\Desktop\api\cheapflight\template-webapi\Template.Infrastructure\BackgroundServices\FlightCheckWorker.cs:line 33
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+
+2026-04-01 12:53:18.479 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 12:54:33.002 +05:00 [INF] [ReqId: ] FlightCheckWorker starting up.
+
+2026-04-01 12:54:33.045 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:54:33.0447232+05:00"
+
+2026-04-01 12:54:33.053 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 12:54:33.056 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 12:54:33.057 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 12:54:33.059 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\cheapflight\template-webapi\template.api
+
+2026-04-01 12:54:34.307 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:54:34.310 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:54:36.408 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 12:54:36.410 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX on 9/20/2026 is now 171.01, which is below the threshold of 5000.00!
+
+2026-04-01 12:54:36.413 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:54:37.578 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 12:54:37.581 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX on 9/20/2026 is now 171.01, which is below the threshold of 9999.00!
+
+2026-04-01 12:54:37.588 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:55:07.603 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:55:07.6032646+05:00"
+
+2026-04-01 12:55:07.628 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:55:07.631 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:55:08.751 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 12:55:08.753 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX on 9/20/2026 is now 171.01, which is below the threshold of 5000.00!
+
+2026-04-01 12:55:08.755 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:55:09.890 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 12:55:09.892 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX on 9/20/2026 is now 171.01, which is below the threshold of 9999.00!
+
+2026-04-01 12:55:09.895 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:55:39.899 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:55:39.8991054+05:00"
+
+2026-04-01 12:55:39.981 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:55:39.983 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:55:41.127 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 12:55:41.129 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX on 9/20/2026 is now 171.01, which is below the threshold of 5000.00!
+
+2026-04-01 12:55:41.132 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:55:42.940 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 12:55:42.943 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX on 9/20/2026 is now 171.01, which is below the threshold of 9999.00!
+
+2026-04-01 12:55:42.946 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:56:12.961 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:56:12.9616479+05:00"
+
+2026-04-01 12:56:12.966 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:56:12.968 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:56:14.136 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 12:56:14.139 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX on 9/20/2026 is now 171.01, which is below the threshold of 5000.00!
+
+2026-04-01 12:56:14.142 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:56:16.408 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 12:56:16.411 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX on 9/20/2026 is now 171.01, which is below the threshold of 9999.00!
+
+2026-04-01 12:56:16.413 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:56:46.427 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:56:46.4271630+05:00"
+
+2026-04-01 12:56:46.433 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:56:46.435 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:56:48.119 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 12:56:48.123 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX on 9/20/2026 is now 171.01, which is below the threshold of 5000.00!
+
+2026-04-01 12:56:48.126 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:56:49.293 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 12:56:49.295 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX on 9/20/2026 is now 171.01, which is below the threshold of 9999.00!
+
+2026-04-01 12:56:49.298 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:57:19.310 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:57:19.3105339+05:00"
+
+2026-04-01 12:57:19.315 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:57:19.318 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:57:20.574 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 12:57:20.577 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX on 9/20/2026 is now 171.01, which is below the threshold of 5000.00!
+
+2026-04-01 12:57:20.579 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:57:21.701 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 12:57:21.703 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX on 9/20/2026 is now 171.01, which is below the threshold of 9999.00!
+
+2026-04-01 12:57:21.706 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:57:51.709 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:57:51.7096003+05:00"
+
+2026-04-01 12:57:51.715 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:57:51.717 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:57:52.822 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 12:57:52.825 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX on 9/20/2026 is now 171.01, which is below the threshold of 5000.00!
+
+2026-04-01 12:57:52.828 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:57:53.958 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 12:57:53.960 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX on 9/20/2026 is now 171.01, which is below the threshold of 9999.00!
+
+2026-04-01 12:57:53.963 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:58:23.970 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:58:23.9705352+05:00"
+
+2026-04-01 12:58:23.975 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:58:23.977 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:58:25.052 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 12:58:25.055 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX on 9/20/2026 is now 171.01, which is below the threshold of 5000.00!
+
+2026-04-01 12:58:25.057 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:58:26.343 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 12:58:26.345 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX on 9/20/2026 is now 171.01, which is below the threshold of 9999.00!
+
+2026-04-01 12:58:26.348 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:58:56.362 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T12:58:56.3626985+05:00"
+
+2026-04-01 12:58:56.368 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 12:58:56.370 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:58:58.237 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 12:58:58.240 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX on 9/20/2026 is now 171.01, which is below the threshold of 5000.00!
+
+2026-04-01 12:58:58.242 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 12:58:59.698 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 12:58:59.701 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX on 9/20/2026 is now 171.01, which is below the threshold of 9999.00!
+
+2026-04-01 12:58:59.703 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 12:59:17.934 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 14:07:40.418 +05:00 [INF] [ReqId: ] FlightCheckWorker starting up.
+
+2026-04-01 14:07:40.459 +05:00 [WRN] [ReqId: ] Running in DEBUG mode. Flight checks will occur every 30 seconds.
+
+2026-04-01 14:07:40.462 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T14:07:40.4615194+05:00"
+
+2026-04-01 14:07:40.469 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 14:07:40.471 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 14:07:40.473 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 14:07:40.474 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 14:07:41.797 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 14:07:41.799 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:07:44.164 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:07:44.366 +05:00 [INF] [ReqId: ] Successfully created notification "d684cbc3-7bbf-46ed-9871-23a8e7ec91ad" for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:07:44.369 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:07:45.571 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:07:45.581 +05:00 [INF] [ReqId: ] Successfully created notification "47e04c82-0e76-40b6-91b7-073ac20e444e" for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:07:45.588 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 14:07:56.692 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 14:09:10.111 +05:00 [INF] [ReqId: ] FlightCheckWorker starting up.
+
+2026-04-01 14:09:10.154 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T14:09:10.1529300+05:00"
+
+2026-04-01 14:09:10.164 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 14:09:10.166 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 14:09:10.168 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 14:09:10.169 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 14:09:11.330 +05:00 [INF] [ReqId: ] Found 2 price alerts to check.
+
+2026-04-01 14:09:11.333 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:09:13.057 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:09:13.060 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 5000.00!
+
+2026-04-01 14:09:13.251 +05:00 [INF] [ReqId: ] Saved new notification "ccfae658-7295-4b4f-849c-c69a815855dd" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:09:13.254 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:09:14.582 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:09:14.586 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:09:14.596 +05:00 [INF] [ReqId: ] Saved new notification "4307c456-2ea5-4c11-ae45-f61d28318f41" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:09:14.604 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 14:09:16.856 +05:00 [INF] [ReqId: 0HNKFPPCSP080:00000001] HTTP POST /api/pricealerts responded 201 in 226.7676 ms
+
+2026-04-01 14:09:44.617 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T14:09:44.6171695+05:00"
+
+2026-04-01 14:09:44.702 +05:00 [INF] [ReqId: ] Found 3 price alerts to check.
+
+2026-04-01 14:09:44.705 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:09:45.816 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:09:45.819 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 5000.00!
+
+2026-04-01 14:09:45.826 +05:00 [INF] [ReqId: ] Saved new notification "4b207ce6-3110-4d11-a512-2b44bbc48b51" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:09:45.829 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:09:46.892 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:09:46.895 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:09:46.904 +05:00 [INF] [ReqId: ] Saved new notification "eb275881-cb4e-4732-b3ee-f327dfab336b" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:09:46.908 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:09:48.182 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:09:48.184 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:09:48.193 +05:00 [INF] [ReqId: ] Saved new notification "b7f8b688-7921-4430-8012-74cbd54a20ca" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:09:48.197 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 14:09:55.257 +05:00 [INF] [ReqId: 0HNKFPPCSP080:00000002] HTTP GET /api/notifications responded 200 in 139.3209 ms
+
+2026-04-01 14:10:18.208 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T14:10:18.2081857+05:00"
+
+2026-04-01 14:10:18.215 +05:00 [INF] [ReqId: ] Found 3 price alerts to check.
+
+2026-04-01 14:10:18.218 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:10:19.396 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:10:19.399 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 5000.00!
+
+2026-04-01 14:10:19.406 +05:00 [INF] [ReqId: ] Saved new notification "86fece59-f17a-471e-a36b-10d659b96bf9" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:10:19.409 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:10:20.565 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:10:20.568 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:10:20.576 +05:00 [INF] [ReqId: ] Saved new notification "72d095a3-5d56-45f0-9198-42e62536c648" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:10:20.580 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:10:21.800 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:10:21.803 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:10:21.809 +05:00 [INF] [ReqId: ] Saved new notification "f1dab41c-44a8-4b15-9593-664e5e6224f5" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:10:21.811 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 14:10:50.548 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 14:11:00.235 +05:00 [INF] [ReqId: ] FlightCheckWorker starting up.
+
+2026-04-01 14:11:00.277 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T14:11:00.2761360+05:00"
+
+2026-04-01 14:11:00.287 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 14:11:00.288 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 14:11:00.290 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 14:11:00.292 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 14:11:01.463 +05:00 [INF] [ReqId: ] Found 3 price alerts to check.
+
+2026-04-01 14:11:01.466 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:11:03.194 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:11:03.197 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 5000.00!
+
+2026-04-01 14:11:03.352 +05:00 [INF] [ReqId: 0HNKFPQCJN8PP:00000001] HTTP GET /api/notifications responded 200 in 306.1244 ms
+
+2026-04-01 14:11:03.374 +05:00 [INF] [ReqId: ] Saved new notification "f7703a7d-e197-41db-aced-bef13269e295" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:11:03.376 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:11:04.641 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:11:04.643 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:11:04.654 +05:00 [INF] [ReqId: ] Saved new notification "3813dc74-b344-48fc-b862-22bf098c163e" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:11:04.658 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:11:06.576 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:11:06.578 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:11:06.589 +05:00 [INF] [ReqId: ] Saved new notification "dd0e33dc-3ca7-4a7a-aa4b-8471f550b2e5" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:11:06.594 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 14:11:36.603 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T14:11:36.6034815+05:00"
+
+2026-04-01 14:11:36.684 +05:00 [INF] [ReqId: ] Found 3 price alerts to check.
+
+2026-04-01 14:11:36.687 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:11:37.985 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:11:37.988 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 5000.00!
+
+2026-04-01 14:11:37.999 +05:00 [INF] [ReqId: ] Saved new notification "319cbba0-0ee4-47a4-871c-e4a4977936db" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:11:38.003 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:11:39.067 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:11:39.069 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:11:39.079 +05:00 [INF] [ReqId: ] Saved new notification "04e6786c-7a45-4d63-affe-0e833c856f6c" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:11:39.083 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:11:40.198 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:11:40.202 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:11:40.211 +05:00 [INF] [ReqId: ] Saved new notification "2eb4e3ac-24c9-49d3-8d9b-b0d23e4f4fc5" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:11:40.214 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 14:11:55.313 +05:00 [INF] [ReqId: 0HNKFPQCJN8PP:00000002] HTTP GET /api/notifications responded 401 in 19.8782 ms
+
+2026-04-01 14:11:59.445 +05:00 [INF] [ReqId: 0HNKFPQCJN8PP:00000003] HTTP GET /api/notifications responded 200 in 15.5698 ms
+
+2026-04-01 14:12:10.222 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T14:12:10.2223920+05:00"
+
+2026-04-01 14:12:10.228 +05:00 [INF] [ReqId: ] Found 3 price alerts to check.
+
+2026-04-01 14:12:10.231 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:12:11.561 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:12:11.565 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 5000.00!
+
+2026-04-01 14:12:11.574 +05:00 [INF] [ReqId: ] Saved new notification "7afa3bba-fa17-4bb2-a985-bf605663468b" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:12:11.577 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:12:12.556 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 14:12:12.781 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:12:12.783 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:12:27.288 +05:00 [INF] [ReqId: ] FlightCheckWorker starting up.
+
+2026-04-01 14:12:27.329 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T14:12:27.3285262+05:00"
+
+2026-04-01 14:12:27.340 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 14:12:27.342 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 14:12:27.344 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 14:12:27.346 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 14:12:28.507 +05:00 [INF] [ReqId: ] Found 3 price alerts to check.
+
+2026-04-01 14:12:28.510 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:12:30.292 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:12:30.294 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 5000.00!
+
+2026-04-01 14:12:30.506 +05:00 [INF] [ReqId: ] Saved new notification "2888f85f-13d4-4871-a623-7a1a572dedea" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:12:30.508 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:12:30.531 +05:00 [INF] [ReqId: 0HNKFPR6IROEL:00000001] HTTP GET /api/notifications responded 200 in 326.0486 ms
+
+2026-04-01 14:12:31.917 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:12:31.920 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:12:31.931 +05:00 [INF] [ReqId: ] Saved new notification "fedb0a17-0c4a-4938-83f6-e14e762a52d8" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:12:31.935 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:12:33.440 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:12:33.443 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:12:33.453 +05:00 [INF] [ReqId: ] Saved new notification "ee9e516a-ba5a-4cf1-8523-7273c0c3dd84" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:12:33.457 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 14:12:36.807 +05:00 [INF] [ReqId: 0HNKFPR6IROEL:00000002] HTTP POST /api/auth/login responded 200 in 156.7060 ms
+
+2026-04-01 14:12:48.057 +05:00 [INF] [ReqId: 0HNKFPR6IROEL:00000003] HTTP GET /api/notifications responded 200 in 12.7863 ms
+
+2026-04-01 14:13:03.469 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T14:13:03.4695133+05:00"
+
+2026-04-01 14:13:03.476 +05:00 [INF] [ReqId: ] Found 3 price alerts to check.
+
+2026-04-01 14:13:03.478 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:13:04.594 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:13:04.597 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 5000.00!
+
+2026-04-01 14:13:04.608 +05:00 [INF] [ReqId: ] Saved new notification "f4b217c1-5638-46f3-819e-09e9f5b5d2e1" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:13:04.611 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:13:05.719 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:13:05.721 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:13:05.731 +05:00 [INF] [ReqId: ] Saved new notification "07cd36b1-9081-459a-8674-96775b73b0e8" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:13:05.735 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:13:06.845 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:13:06.849 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:13:06.857 +05:00 [INF] [ReqId: ] Saved new notification "a98b90e1-b101-41bb-84dd-ee315b6fcb1d" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:13:06.860 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 14:13:36.875 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T14:13:36.8756446+05:00"
+
+2026-04-01 14:13:36.883 +05:00 [INF] [ReqId: ] Found 3 price alerts to check.
+
+2026-04-01 14:13:36.885 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:13:38.014 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:13:38.018 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 5000.00!
+
+2026-04-01 14:13:38.028 +05:00 [INF] [ReqId: ] Saved new notification "951aa530-730f-4efe-a436-7586ddfe9655" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:13:38.032 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:13:39.112 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:13:39.115 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:13:39.124 +05:00 [INF] [ReqId: ] Saved new notification "f5892955-80e0-4896-bde8-603a15fdf0bb" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:13:39.127 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:13:40.357 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:13:40.360 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:13:40.369 +05:00 [INF] [ReqId: ] Saved new notification "ca484bab-3d55-4788-9b0b-ea29c151d73a" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:13:40.373 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 14:14:10.378 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T14:14:10.3786825+05:00"
+
+2026-04-01 14:14:10.384 +05:00 [INF] [ReqId: ] Found 3 price alerts to check.
+
+2026-04-01 14:14:10.387 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:14:12.351 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:14:12.354 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 5000.00!
+
+2026-04-01 14:14:12.364 +05:00 [INF] [ReqId: ] Saved new notification "861981e1-aaf4-491b-8f1d-a9805be450df" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:14:12.367 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:14:13.524 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:14:13.528 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:14:13.533 +05:00 [INF] [ReqId: ] Saved new notification "dc96ca34-922d-425f-b495-37f895beeec3" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:14:13.535 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:14:14.666 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:14:14.668 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:14:14.678 +05:00 [INF] [ReqId: ] Saved new notification "618d4922-8ed4-47fe-8410-9f284521c960" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:14:14.681 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 14:14:44.685 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T14:14:44.6858693+05:00"
+
+2026-04-01 14:14:44.692 +05:00 [INF] [ReqId: ] Found 3 price alerts to check.
+
+2026-04-01 14:14:44.694 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:14:46.893 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:14:46.896 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 5000.00!
+
+2026-04-01 14:14:46.910 +05:00 [INF] [ReqId: ] Saved new notification "b3f3fa3e-a61d-4749-a3c5-f3670e8cfe03" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:14:46.913 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:14:48.691 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:14:48.693 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:14:48.703 +05:00 [INF] [ReqId: ] Saved new notification "15936a31-7888-42d2-b3ea-c25b4688c9c2" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:14:48.706 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:14:53.117 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:14:53.120 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:14:53.131 +05:00 [INF] [ReqId: ] Saved new notification "e410b1e0-6bf4-4106-8020-894cf077e186" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:14:53.134 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 14:15:08.957 +05:00 [INF] [ReqId: ] Application is shutting down...
+
+2026-04-01 14:16:46.497 +05:00 [INF] [ReqId: ] FlightCheckWorker starting up.
+
+2026-04-01 14:16:46.539 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T14:16:46.5380644+05:00"
+
+2026-04-01 14:16:46.547 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-04-01 14:16:46.550 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-04-01 14:16:46.552 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-04-01 14:16:46.553 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\api\CheapFlight\template-webapi\template.api
+
+2026-04-01 14:16:47.553 +05:00 [INF] [ReqId: 0HNKFPTJ931AG:00000001] HTTP GET /swagger responded 301 in 5.8505 ms
+
+2026-04-01 14:16:47.639 +05:00 [INF] [ReqId: 0HNKFPTJ931AG:00000002] HTTP GET /swagger/index.html responded 200 in 71.3315 ms
+
+2026-04-01 14:16:47.666 +05:00 [INF] [ReqId: 0HNKFPTJ931AK:00000001] HTTP GET /swagger/index.js responded 200 in 0.6459 ms
+
+2026-04-01 14:16:47.673 +05:00 [INF] [ReqId: 0HNKFPTJ931AH:00000001] HTTP GET /swagger/index.css responded 200 in 10.9549 ms
+
+2026-04-01 14:16:47.673 +05:00 [INF] [ReqId: 0HNKFPTJ931AG:00000003] HTTP GET /swagger/swagger-ui.css responded 200 in 13.1552 ms
+
+2026-04-01 14:16:47.692 +05:00 [INF] [ReqId: 0HNKFPTJ931AJ:00000001] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 27.1707 ms
+
+2026-04-01 14:16:47.692 +05:00 [INF] [ReqId: 0HNKFPTJ931AI:00000001] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 27.2247 ms
+
+2026-04-01 14:16:47.744 +05:00 [INF] [ReqId: ] Found 3 price alerts to check.
+
+2026-04-01 14:16:47.747 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:16:48.047 +05:00 [INF] [ReqId: 0HNKFPTJ931AJ:00000002] HTTP GET /swagger/favicon-32x32.png responded 200 in 3.5591 ms
+
+2026-04-01 14:16:48.186 +05:00 [INF] [ReqId: 0HNKFPTJ931AI:00000002] HTTP GET /openapi/v1.json responded 200 in 207.7717 ms
+
+2026-04-01 14:16:50.146 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:16:50.149 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 5000.00!
+
+2026-04-01 14:16:50.331 +05:00 [INF] [ReqId: ] Saved new notification "00646561-cb49-4aaf-9fda-60f82da5da50" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:16:50.334 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:16:51.824 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:16:51.827 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:16:51.834 +05:00 [INF] [ReqId: ] Saved new notification "f4b49606-be71-490c-ad11-faea1049bc43" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:16:51.838 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:16:53.047 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:16:53.050 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:16:53.059 +05:00 [INF] [ReqId: ] Saved new notification "f4b9514d-fa34-4108-a718-ab96877e09d6" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:16:53.066 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 14:17:23.076 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T14:17:23.0759736+05:00"
+
+2026-04-01 14:17:23.100 +05:00 [INF] [ReqId: ] Found 3 price alerts to check.
+
+2026-04-01 14:17:23.103 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:17:24.453 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:17:24.456 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 5000.00!
+
+2026-04-01 14:17:24.465 +05:00 [INF] [ReqId: ] Saved new notification "b86e46e8-d921-4ebc-931b-e0aa9c600e37" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:17:24.469 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:17:25.657 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:17:25.660 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:17:25.669 +05:00 [INF] [ReqId: ] Saved new notification "90cc1a6a-b8a0-4748-80d1-45f07614658b" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:17:25.672 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:17:27.066 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:17:27.069 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:17:27.074 +05:00 [INF] [ReqId: ] Saved new notification "a589179a-59fd-49a9-800d-ea2e5397f151" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:17:27.078 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 14:17:57.089 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T14:17:57.0891583+05:00"
+
+2026-04-01 14:17:57.170 +05:00 [INF] [ReqId: ] Found 3 price alerts to check.
+
+2026-04-01 14:17:57.173 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:17:58.380 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:17:58.383 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 5000.00!
+
+2026-04-01 14:17:58.393 +05:00 [INF] [ReqId: ] Saved new notification "0a803edd-fe6a-4fc9-aac2-22f28f73ace4" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:17:58.397 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:17:59.695 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:17:59.698 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:17:59.708 +05:00 [INF] [ReqId: ] Saved new notification "72430680-177e-42ad-bac0-0054bdd5ad11" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:17:59.711 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:18:01.475 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:18:01.478 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:18:01.487 +05:00 [INF] [ReqId: ] Saved new notification "0299fec8-85b3-4b3f-a33a-ec02bdb55a29" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:18:01.490 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 14:18:31.502 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T14:18:31.5022875+05:00"
+
+2026-04-01 14:18:31.508 +05:00 [INF] [ReqId: ] Found 3 price alerts to check.
+
+2026-04-01 14:18:31.511 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:18:33.102 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:18:33.105 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 5000.00!
+
+2026-04-01 14:18:33.116 +05:00 [INF] [ReqId: ] Saved new notification "d98eb98e-7458-4b11-9d67-a1ade8d50fb0" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:18:33.119 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:18:35.127 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:18:35.130 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:18:35.139 +05:00 [INF] [ReqId: ] Saved new notification "eb9207ec-7059-4720-8b85-2e5ae0319420" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:18:35.143 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:18:36.475 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:18:36.479 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:18:36.488 +05:00 [INF] [ReqId: ] Saved new notification "9e37294d-419f-41c3-9ff7-831c674fbaa4" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:18:36.491 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 14:19:06.508 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T14:19:06.5080495+05:00"
+
+2026-04-01 14:19:06.513 +05:00 [INF] [ReqId: ] Found 3 price alerts to check.
+
+2026-04-01 14:19:06.516 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:19:07.911 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:19:07.914 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 5000.00!
+
+2026-04-01 14:19:07.925 +05:00 [INF] [ReqId: ] Saved new notification "81b54720-af31-4028-a5fc-0e125a10598c" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:19:07.928 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:19:08.910 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:19:08.914 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:19:08.921 +05:00 [INF] [ReqId: ] Saved new notification "0cbdfac3-02cd-421c-b12e-2b187b3abe4b" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:19:08.924 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:19:09.923 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:19:09.926 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:19:09.935 +05:00 [INF] [ReqId: ] Saved new notification "9e540d48-bcb9-4aec-bac8-b9abd27c78d6" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:19:09.939 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 14:19:39.955 +05:00 [INF] [ReqId: ] FlightCheckWorker running at: "2026-04-01T14:19:39.9553516+05:00"
+
+2026-04-01 14:19:39.961 +05:00 [INF] [ReqId: ] Found 3 price alerts to check.
+
+2026-04-01 14:19:39.964 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:19:40.955 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:19:40.958 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 5000.00!
+
+2026-04-01 14:19:40.969 +05:00 [INF] [ReqId: ] Saved new notification "36961cb0-e977-4caa-92bf-825a8ccc69c6" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:19:40.972 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:19:42.646 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:19:42.649 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:19:42.658 +05:00 [INF] [ReqId: ] Saved new notification "89a4a057-0554-4429-a9b5-b6f9cd9a2cfc" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:19:42.661 +05:00 [INF] [ReqId: ] Checking alert for JFK-LAX for user "ffc335b2-b412-475d-af2d-fe43651e92ba"
+
+2026-04-01 14:19:43.951 +05:00 [WRN] [ReqId: ] !!! Price Alert Triggered for User "ffc335b2-b412-475d-af2d-fe43651e92ba" !!!
+
+2026-04-01 14:19:43.954 +05:00 [WRN] [ReqId: ] Flight from JFK to LAX is now 171.03, which is below the threshold of 9999.00!
+
+2026-04-01 14:19:43.964 +05:00 [INF] [ReqId: ] Saved new notification "8d8981f9-494e-43f4-af0d-a4d1b929d3ae" for user "ffc335b2-b412-475d-af2d-fe43651e92ba".
+
+2026-04-01 14:19:43.967 +05:00 [INF] [ReqId: ] FlightCheckWorker finished run. Waiting for next cycle.
+
+2026-04-01 14:20:01.675 +05:00 [INF] [ReqId: ] Application is shutting down...
+

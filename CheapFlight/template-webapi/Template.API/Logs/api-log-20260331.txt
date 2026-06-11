@@ -1,0 +1,540 @@
+2026-03-31 10:15:54.371 +05:00 [INF] [ReqId: ] Now listening on: https://localhost:7162
+
+2026-03-31 10:15:54.423 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-03-31 10:15:54.491 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-03-31 10:15:54.493 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-03-31 10:15:54.495 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\TEMP\template-webapi\Template.API
+
+2026-03-31 10:16:18.573 +05:00 [INF] [ReqId: 0HNKESIHSAMKK:00000001] HTTP GET /api/Products responded 307 in 17.6980 ms
+
+2026-03-31 10:16:24.544 +05:00 [INF] [ReqId: 0HNKESIHSAMKK:00000002] HTTP GET /api/Products responded 307 in 1.2520 ms
+
+2026-03-31 10:16:27.915 +05:00 [INF] [ReqId: 0HNKESIHSAMKL:00000001] HTTP GET /api/Products responded 307 in 0.0560 ms
+
+2026-03-31 10:16:28.850 +05:00 [WRN] [ReqId: 0HNKESIHSAMKN:00000001] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-03-31 10:16:30.023 +05:00 [INF] [ReqId: 0HNKESIHSAMKN:00000001] HTTP GET /api/Products responded 200 in 2007.4458 ms
+
+2026-03-31 10:16:30.194 +05:00 [INF] [ReqId: 0HNKESIHSAMKN:00000003] HTTP GET /favicon.ico responded 404 in 0.2406 ms
+
+2026-03-31 10:17:53.950 +05:00 [INF] [ReqId: ] Now listening on: https://localhost:7162
+
+2026-03-31 10:17:53.992 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-03-31 10:17:54.050 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-03-31 10:17:54.051 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-03-31 10:17:54.053 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\TEMP\template-webapi\Template.API
+
+2026-03-31 10:18:08.435 +05:00 [WRN] [ReqId: 0HNKESJIDRG10:00000001] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-03-31 10:18:09.425 +05:00 [INF] [ReqId: 0HNKESJIDRG10:00000001] HTTP GET /api/Products responded 200 in 1683.6318 ms
+
+2026-03-31 10:18:14.310 +05:00 [INF] [ReqId: 0HNKESJIDRG10:00000002] HTTP GET /api/Products responded 200 in 47.7521 ms
+
+2026-03-31 10:18:15.068 +05:00 [INF] [ReqId: 0HNKESJIDRG10:00000003] HTTP GET /api/Products responded 200 in 83.5460 ms
+
+2026-03-31 10:18:15.519 +05:00 [INF] [ReqId: 0HNKESJIDRG10:00000004] HTTP GET /api/Products responded 200 in 5.7897 ms
+
+2026-03-31 10:18:16.146 +05:00 [INF] [ReqId: 0HNKESJIDRG10:00000005] HTTP GET /api/Products responded 200 in 5.3875 ms
+
+2026-03-31 10:18:18.770 +05:00 [INF] [ReqId: 0HNKESJIDRG11:00000001] HTTP GET /api/Products responded 200 in 8.4697 ms
+
+2026-03-31 10:18:19.485 +05:00 [INF] [ReqId: 0HNKESJIDRG11:00000003] HTTP GET /api/Products responded 200 in 4.1383 ms
+
+2026-03-31 10:18:21.593 +05:00 [INF] [ReqId: 0HNKESJIDRG11:00000005] HTTP GET /api/ responded 404 in 0.1865 ms
+
+2026-03-31 10:18:27.551 +05:00 [INF] [ReqId: 0HNKESJIDRG11:00000007] HTTP GET /api/products responded 200 in 5.0375 ms
+
+2026-03-31 10:20:43.696 +05:00 [INF] [ReqId: 0HNKESJIDRG1K:00000001] HTTP GET /api/Products responded 200 in 6.9506 ms
+
+2026-03-31 10:20:49.015 +05:00 [INF] [ReqId: 0HNKESJIDRG1K:00000002] HTTP GET /api/Products responded 200 in 10.3108 ms
+
+2026-03-31 10:20:49.406 +05:00 [INF] [ReqId: 0HNKESJIDRG1K:00000003] HTTP GET /api/Products responded 200 in 10.3391 ms
+
+2026-03-31 10:20:49.583 +05:00 [INF] [ReqId: 0HNKESJIDRG1K:00000004] HTTP GET /api/Products responded 200 in 7.7058 ms
+
+2026-03-31 10:20:49.764 +05:00 [INF] [ReqId: 0HNKESJIDRG1K:00000005] HTTP GET /api/Products responded 200 in 8.1002 ms
+
+2026-03-31 10:20:49.946 +05:00 [INF] [ReqId: 0HNKESJIDRG1K:00000006] HTTP GET /api/Products responded 200 in 9.3581 ms
+
+2026-03-31 10:20:50.152 +05:00 [INF] [ReqId: 0HNKESJIDRG1K:00000007] HTTP GET /api/Products responded 200 in 7.6225 ms
+
+2026-03-31 10:20:50.338 +05:00 [INF] [ReqId: 0HNKESJIDRG1K:00000008] HTTP GET /api/Products responded 200 in 4.5348 ms
+
+2026-03-31 10:20:50.521 +05:00 [INF] [ReqId: 0HNKESJIDRG1K:00000009] HTTP GET /api/Products responded 200 in 3.6231 ms
+
+2026-03-31 10:20:55.100 +05:00 [INF] [ReqId: 0HNKESJIDRG11:00000009] HTTP GET /api/products responded 200 in 3.9241 ms
+
+2026-03-31 10:20:55.631 +05:00 [INF] [ReqId: 0HNKESJIDRG11:0000000B] HTTP GET /api/products responded 200 in 3.7879 ms
+
+2026-03-31 10:20:55.813 +05:00 [INF] [ReqId: 0HNKESJIDRG11:0000000D] HTTP GET /api/products responded 200 in 3.6121 ms
+
+2026-03-31 10:20:56.016 +05:00 [INF] [ReqId: 0HNKESJIDRG11:0000000F] HTTP GET /api/products responded 200 in 3.6636 ms
+
+2026-03-31 10:20:56.183 +05:00 [INF] [ReqId: 0HNKESJIDRG11:00000011] HTTP GET /api/products responded 200 in 3.8932 ms
+
+2026-03-31 10:20:56.471 +05:00 [INF] [ReqId: 0HNKESJIDRG11:00000013] HTTP GET /api/products responded 200 in 3.4596 ms
+
+2026-03-31 10:20:57.264 +05:00 [INF] [ReqId: 0HNKESJIDRG11:00000015] HTTP GET /api/products responded 200 in 4.0084 ms
+
+2026-03-31 10:21:18.908 +05:00 [INF] [ReqId: 0HNKESJIDRG11:00000017] HTTP GET /api/products responded 200 in 6.4270 ms
+
+2026-03-31 10:21:19.414 +05:00 [INF] [ReqId: 0HNKESJIDRG11:00000019] HTTP GET /api/products responded 200 in 3.7531 ms
+
+2026-03-31 10:21:19.670 +05:00 [INF] [ReqId: 0HNKESJIDRG11:0000001B] HTTP GET /api/products responded 200 in 3.5474 ms
+
+2026-03-31 10:21:19.897 +05:00 [INF] [ReqId: 0HNKESJIDRG11:0000001D] HTTP GET /api/products responded 200 in 3.5373 ms
+
+2026-03-31 10:21:20.352 +05:00 [INF] [ReqId: 0HNKESJIDRG11:0000001F] HTTP GET /api/products responded 200 in 4.1684 ms
+
+2026-03-31 10:21:45.855 +05:00 [INF] [ReqId: 0HNKESJIDRG11:00000021] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.1480 ms
+
+2026-03-31 10:21:56.228 +05:00 [INF] [ReqId: 0HNKESJIDRG11:00000023] HTTP GET /api/products responded 200 in 3.7519 ms
+
+2026-03-31 10:21:56.451 +05:00 [INF] [ReqId: 0HNKESJIDRG11:00000025] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.0464 ms
+
+2026-03-31 10:21:57.048 +05:00 [INF] [ReqId: 0HNKESJIDRG11:00000027] HTTP GET /api/products responded 200 in 4.1953 ms
+
+2026-03-31 10:21:57.266 +05:00 [INF] [ReqId: 0HNKESJIDRG11:00000029] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.0274 ms
+
+2026-03-31 10:22:00.468 +05:00 [INF] [ReqId: 0HNKESJIDRG11:0000002B] HTTP GET /api/products responded 200 in 5.7528 ms
+
+2026-03-31 10:22:00.686 +05:00 [INF] [ReqId: 0HNKESJIDRG11:0000002D] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 0.0443 ms
+
+2026-03-31 10:22:22.391 +05:00 [INF] [ReqId: 0HNKESJIDRG1L:00000001] HTTP GET /api/Products responded 200 in 4.6566 ms
+
+2026-03-31 10:23:00.342 +05:00 [INF] [ReqId: 0HNKESJIDRG1M:00000001] HTTP GET /api/Products responded 200 in 2.9018 ms
+
+2026-03-31 10:23:05.368 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000001] HTTP GET /api/Products responded 200 in 3.2104 ms
+
+2026-03-31 10:24:28.239 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000003] HTTP GET /api/Products responded 200 in 15.1563 ms
+
+2026-03-31 10:24:30.022 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000005] HTTP GET /api/Products responded 200 in 5.6406 ms
+
+2026-03-31 10:24:33.427 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000007] HTTP GET /api/Products responded 200 in 16.6236 ms
+
+2026-03-31 10:24:34.070 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000009] HTTP GET /api/Products responded 200 in 3.7931 ms
+
+2026-03-31 10:24:34.414 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000000B] HTTP GET /api/Products responded 200 in 3.0956 ms
+
+2026-03-31 10:24:34.853 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000000D] HTTP GET /api/Products responded 200 in 2.8070 ms
+
+2026-03-31 10:24:35.870 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000000F] HTTP GET /api/Products responded 200 in 2.8848 ms
+
+2026-03-31 10:24:36.366 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000011] HTTP GET /api/Products responded 200 in 2.9733 ms
+
+2026-03-31 10:24:37.008 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000013] HTTP GET /api/Products responded 200 in 13.5374 ms
+
+2026-03-31 10:24:37.317 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000015] HTTP GET /api/Products responded 200 in 2.9542 ms
+
+2026-03-31 10:24:37.478 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000017] HTTP GET /api/Products responded 200 in 2.7276 ms
+
+2026-03-31 10:24:37.613 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000019] HTTP GET /api/Products responded 200 in 2.7858 ms
+
+2026-03-31 10:24:37.759 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000001B] HTTP GET /api/Products responded 200 in 4.0397 ms
+
+2026-03-31 10:24:37.894 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000001D] HTTP GET /api/Products responded 200 in 3.0682 ms
+
+2026-03-31 10:24:38.037 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000001F] HTTP GET /api/Products responded 200 in 2.9188 ms
+
+2026-03-31 10:24:38.174 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000021] HTTP GET /api/Products responded 200 in 3.6253 ms
+
+2026-03-31 10:24:38.310 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000023] HTTP GET /api/Products responded 200 in 3.2133 ms
+
+2026-03-31 10:24:38.445 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000025] HTTP GET /api/Products responded 200 in 2.8718 ms
+
+2026-03-31 10:24:38.597 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000027] HTTP GET /api/Products responded 200 in 2.8779 ms
+
+2026-03-31 10:24:38.733 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000029] HTTP GET /api/Products responded 200 in 2.7328 ms
+
+2026-03-31 10:24:38.879 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000002B] HTTP GET /api/Products responded 200 in 2.8198 ms
+
+2026-03-31 10:24:39.021 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000002D] HTTP GET /api/Products responded 200 in 2.8123 ms
+
+2026-03-31 10:24:39.165 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000002F] HTTP GET /api/Products responded 200 in 2.8292 ms
+
+2026-03-31 10:24:39.294 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000031] HTTP GET /api/Products responded 200 in 2.9079 ms
+
+2026-03-31 10:24:39.413 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000033] HTTP GET /api/Products responded 200 in 2.8762 ms
+
+2026-03-31 10:24:39.550 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000035] HTTP GET /api/Products responded 200 in 3.3498 ms
+
+2026-03-31 10:24:39.694 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000037] HTTP GET /api/Products responded 200 in 2.9087 ms
+
+2026-03-31 10:24:39.829 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000039] HTTP GET /api/Products responded 200 in 2.8968 ms
+
+2026-03-31 10:24:39.990 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000003B] HTTP GET /api/Products responded 200 in 3.7539 ms
+
+2026-03-31 10:24:40.142 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000003D] HTTP GET /api/Products responded 200 in 3.2057 ms
+
+2026-03-31 10:24:40.295 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000003F] HTTP GET /api/Products responded 200 in 2.8211 ms
+
+2026-03-31 10:24:40.429 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000041] HTTP GET /api/Products responded 200 in 2.8484 ms
+
+2026-03-31 10:24:40.574 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000043] HTTP GET /api/Products responded 200 in 3.7030 ms
+
+2026-03-31 10:24:40.709 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000045] HTTP GET /api/Products responded 200 in 2.7756 ms
+
+2026-03-31 10:24:40.974 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000047] HTTP GET /api/Products responded 200 in 3.2842 ms
+
+2026-03-31 10:24:41.101 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000049] HTTP GET /api/Products responded 200 in 2.7145 ms
+
+2026-03-31 10:24:41.253 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000004B] HTTP GET /api/Products responded 200 in 2.7221 ms
+
+2026-03-31 10:24:41.485 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000004D] HTTP GET /api/Products responded 200 in 2.8198 ms
+
+2026-03-31 10:24:41.645 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000004F] HTTP GET /api/Products responded 200 in 2.7167 ms
+
+2026-03-31 10:24:41.797 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000051] HTTP GET /api/Products responded 200 in 2.7525 ms
+
+2026-03-31 10:24:41.965 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000053] HTTP GET /api/Products responded 200 in 2.7006 ms
+
+2026-03-31 10:24:42.101 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000055] HTTP GET /api/Products responded 200 in 2.7027 ms
+
+2026-03-31 10:24:42.261 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000057] HTTP GET /api/Products responded 200 in 2.7518 ms
+
+2026-03-31 10:24:42.406 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000059] HTTP GET /api/Products responded 200 in 3.1385 ms
+
+2026-03-31 10:24:42.558 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000005B] HTTP GET /api/Products responded 200 in 3.0519 ms
+
+2026-03-31 10:24:42.710 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000005D] HTTP GET /api/Products responded 200 in 2.7607 ms
+
+2026-03-31 10:24:42.861 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000005F] HTTP GET /api/Products responded 200 in 2.7490 ms
+
+2026-03-31 10:24:43.013 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000061] HTTP GET /api/Products responded 200 in 2.8312 ms
+
+2026-03-31 10:24:43.181 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000063] HTTP GET /api/Products responded 200 in 2.8227 ms
+
+2026-03-31 10:24:43.326 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000065] HTTP GET /api/Products responded 200 in 2.9219 ms
+
+2026-03-31 10:24:43.493 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000067] HTTP GET /api/Products responded 200 in 2.8298 ms
+
+2026-03-31 10:24:43.661 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000069] HTTP GET /api/Products responded 200 in 2.8273 ms
+
+2026-03-31 10:24:43.829 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000006B] HTTP GET /api/Products responded 200 in 2.9059 ms
+
+2026-03-31 10:24:43.981 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000006D] HTTP GET /api/Products responded 200 in 2.8288 ms
+
+2026-03-31 10:24:44.142 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000006F] HTTP GET /api/Products responded 200 in 3.6467 ms
+
+2026-03-31 10:24:44.285 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000071] HTTP GET /api/Products responded 200 in 2.7529 ms
+
+2026-03-31 10:24:44.429 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000073] HTTP GET /api/Products responded 200 in 2.8170 ms
+
+2026-03-31 10:24:44.581 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000075] HTTP GET /api/Products responded 200 in 2.8254 ms
+
+2026-03-31 10:24:44.741 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000077] HTTP GET /api/Products responded 200 in 2.9619 ms
+
+2026-03-31 10:24:44.917 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000079] HTTP GET /api/Products responded 200 in 2.8922 ms
+
+2026-03-31 10:24:45.069 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000007B] HTTP GET /api/Products responded 200 in 3.1364 ms
+
+2026-03-31 10:25:44.713 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000007D] HTTP GET /api/Products responded 200 in 5.3584 ms
+
+2026-03-31 10:25:44.862 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000007F] HTTP GET /api/Products responded 200 in 3.2570 ms
+
+2026-03-31 10:25:44.998 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000081] HTTP GET /api/Products responded 200 in 3.1013 ms
+
+2026-03-31 10:25:45.141 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000083] HTTP GET /api/Products responded 200 in 2.8395 ms
+
+2026-03-31 10:25:45.293 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000085] HTTP GET /api/Products responded 200 in 2.8739 ms
+
+2026-03-31 10:25:45.437 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000087] HTTP GET /api/Products responded 200 in 2.7652 ms
+
+2026-03-31 10:25:45.582 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000089] HTTP GET /api/Products responded 200 in 3.0693 ms
+
+2026-03-31 10:25:45.718 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000008B] HTTP GET /api/Products responded 200 in 2.8219 ms
+
+2026-03-31 10:25:45.853 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000008D] HTTP GET /api/Products responded 200 in 2.7795 ms
+
+2026-03-31 10:25:45.998 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000008F] HTTP GET /api/Products responded 200 in 3.0659 ms
+
+2026-03-31 10:25:46.141 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000091] HTTP GET /api/Products responded 200 in 2.8254 ms
+
+2026-03-31 10:25:46.269 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000093] HTTP GET /api/Products responded 200 in 2.8713 ms
+
+2026-03-31 10:25:46.421 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000095] HTTP GET /api/Products responded 200 in 2.8526 ms
+
+2026-03-31 10:25:46.701 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000097] HTTP GET /api/Products responded 200 in 3.0039 ms
+
+2026-03-31 10:25:46.846 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000099] HTTP GET /api/Products responded 200 in 3.9659 ms
+
+2026-03-31 10:25:46.973 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000009B] HTTP GET /api/Products responded 200 in 2.9726 ms
+
+2026-03-31 10:25:47.109 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000009D] HTTP GET /api/Products responded 200 in 2.8776 ms
+
+2026-03-31 10:25:47.830 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000009F] HTTP GET /api/Products responded 200 in 3.1810 ms
+
+2026-03-31 10:25:48.677 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000A1] HTTP GET /api/Products responded 200 in 3.1203 ms
+
+2026-03-31 10:25:48.846 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000A3] HTTP GET /api/Products responded 200 in 3.5263 ms
+
+2026-03-31 10:25:48.998 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000A5] HTTP GET /api/Products responded 200 in 3.0995 ms
+
+2026-03-31 10:25:49.150 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000A7] HTTP GET /api/Products responded 200 in 2.8398 ms
+
+2026-03-31 10:25:49.301 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000A9] HTTP GET /api/Products responded 200 in 2.8309 ms
+
+2026-03-31 10:25:49.453 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000AB] HTTP GET /api/Products responded 200 in 2.9007 ms
+
+2026-03-31 10:25:49.613 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000AD] HTTP GET /api/Products responded 200 in 3.0520 ms
+
+2026-03-31 10:25:49.781 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000AF] HTTP GET /api/Products responded 200 in 2.8567 ms
+
+2026-03-31 10:25:49.933 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000B1] HTTP GET /api/Products responded 200 in 2.8392 ms
+
+2026-03-31 10:25:50.102 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000B3] HTTP GET /api/Products responded 200 in 3.2206 ms
+
+2026-03-31 10:25:50.262 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000B5] HTTP GET /api/Products responded 200 in 3.4393 ms
+
+2026-03-31 10:25:50.437 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000B7] HTTP GET /api/Products responded 200 in 2.9805 ms
+
+2026-03-31 10:25:50.605 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000B9] HTTP GET /api/Products responded 200 in 2.8485 ms
+
+2026-03-31 10:25:50.766 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000BB] HTTP GET /api/Products responded 200 in 2.9844 ms
+
+2026-03-31 10:25:50.949 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000BD] HTTP GET /api/Products responded 200 in 2.9948 ms
+
+2026-03-31 10:25:51.117 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000BF] HTTP GET /api/Products responded 200 in 2.9270 ms
+
+2026-03-31 10:25:51.269 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000C1] HTTP GET /api/Products responded 200 in 2.9265 ms
+
+2026-03-31 10:25:51.589 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000C3] HTTP GET /api/Products responded 200 in 2.9994 ms
+
+2026-03-31 10:25:51.749 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000C5] HTTP GET /api/Products responded 200 in 3.0337 ms
+
+2026-03-31 10:25:51.910 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000C7] HTTP GET /api/Products responded 200 in 3.2106 ms
+
+2026-03-31 10:25:52.062 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000C9] HTTP GET /api/Products responded 200 in 3.7176 ms
+
+2026-03-31 10:25:52.221 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000CB] HTTP GET /api/Products responded 200 in 2.9641 ms
+
+2026-03-31 10:25:52.389 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000CD] HTTP GET /api/Products responded 200 in 3.0341 ms
+
+2026-03-31 10:25:52.541 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000CF] HTTP GET /api/Products responded 200 in 3.0269 ms
+
+2026-03-31 10:25:52.701 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000D1] HTTP GET /api/Products responded 200 in 3.0396 ms
+
+2026-03-31 10:25:52.862 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000D3] HTTP GET /api/Products responded 200 in 3.6957 ms
+
+2026-03-31 10:25:53.021 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000D5] HTTP GET /api/Products responded 200 in 3.0598 ms
+
+2026-03-31 10:25:53.189 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000D7] HTTP GET /api/Products responded 200 in 3.0364 ms
+
+2026-03-31 10:25:53.341 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000D9] HTTP GET /api/Products responded 200 in 3.0244 ms
+
+2026-03-31 10:25:53.485 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000DB] HTTP GET /api/Products responded 200 in 3.0926 ms
+
+2026-03-31 10:25:53.639 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000DD] HTTP GET /api/Products responded 200 in 3.1383 ms
+
+2026-03-31 10:25:53.798 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000DF] HTTP GET /api/Products responded 200 in 3.1179 ms
+
+2026-03-31 10:25:53.941 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000E1] HTTP GET /api/Products responded 200 in 3.1045 ms
+
+2026-03-31 10:25:54.094 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000E3] HTTP GET /api/Products responded 200 in 3.8603 ms
+
+2026-03-31 10:25:54.262 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000E5] HTTP GET /api/Products responded 200 in 3.7639 ms
+
+2026-03-31 10:25:54.405 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000E7] HTTP GET /api/Products responded 200 in 3.1196 ms
+
+2026-03-31 10:25:54.565 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000E9] HTTP GET /api/Products responded 200 in 3.0611 ms
+
+2026-03-31 10:25:54.710 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000EB] HTTP GET /api/Products responded 200 in 3.5263 ms
+
+2026-03-31 10:25:54.853 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000ED] HTTP GET /api/Products responded 200 in 3.1391 ms
+
+2026-03-31 10:25:54.989 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000EF] HTTP GET /api/Products responded 200 in 3.1821 ms
+
+2026-03-31 10:25:55.151 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000F1] HTTP GET /api/Products responded 200 in 20.4095 ms
+
+2026-03-31 10:25:55.277 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000F3] HTTP GET /api/Products responded 200 in 3.5813 ms
+
+2026-03-31 10:25:55.421 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000F5] HTTP GET /api/Products responded 200 in 3.0755 ms
+
+2026-03-31 10:25:55.573 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000F7] HTTP GET /api/Products responded 200 in 2.9674 ms
+
+2026-03-31 10:25:55.725 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000F9] HTTP GET /api/Products responded 200 in 3.0661 ms
+
+2026-03-31 10:25:55.878 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000FB] HTTP GET /api/Products responded 200 in 3.6126 ms
+
+2026-03-31 10:25:56.037 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000FD] HTTP GET /api/Products responded 200 in 3.0637 ms
+
+2026-03-31 10:27:15.786 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:000000FF] HTTP GET /api/Products responded 200 in 10.6339 ms
+
+2026-03-31 10:27:18.174 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000101] HTTP GET /api/Products responded 200 in 2.8377 ms
+
+2026-03-31 10:27:23.893 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000103] HTTP GET /api/Products responded 200 in 2.6263 ms
+
+2026-03-31 10:27:57.681 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000105] HTTP GET /api/Products responded 200 in 4.9528 ms
+
+2026-03-31 10:28:01.149 +05:00 [INF] [ReqId: 0HNKESJIDRG1O:00000001] HTTP GET /api/Products responded 200 in 4.4751 ms
+
+2026-03-31 10:28:29.345 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000107] HTTP GET /api/Products responded 200 in 2.7529 ms
+
+2026-03-31 10:28:31.340 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000109] HTTP GET /api/Products responded 200 in 2.3499 ms
+
+2026-03-31 10:28:39.572 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000010B] HTTP GET /api/Products responded 200 in 2.5981 ms
+
+2026-03-31 10:28:47.139 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000010D] HTTP GET /api/Products responded 200 in 2.9051 ms
+
+2026-03-31 10:28:55.286 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000010F] Fetched from DB
+
+2026-03-31 10:28:55.340 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000010F] HTTP GET /api/Products/555 responded 200 in 65.3148 ms
+
+2026-03-31 10:28:57.195 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000111] Fetched From Cache
+
+2026-03-31 10:28:57.197 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000111] HTTP GET /api/Products/555 responded 200 in 2.9630 ms
+
+2026-03-31 10:28:57.986 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000113] Fetched From Cache
+
+2026-03-31 10:28:57.989 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000113] HTTP GET /api/Products/555 responded 200 in 2.9736 ms
+
+2026-03-31 10:29:17.811 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000115] Fetched from DB
+
+2026-03-31 10:29:17.818 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000115] HTTP GET /api/Products/655 responded 200 in 6.8001 ms
+
+2026-03-31 10:29:22.642 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000117] Fetched From Cache
+
+2026-03-31 10:29:22.645 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000117] HTTP GET /api/Products/655 responded 200 in 3.2775 ms
+
+2026-03-31 10:29:23.378 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000119] Fetched From Cache
+
+2026-03-31 10:29:23.380 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000119] HTTP GET /api/Products/655 responded 200 in 2.7201 ms
+
+2026-03-31 10:29:24.028 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000011B] Fetched From Cache
+
+2026-03-31 10:29:24.030 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000011B] HTTP GET /api/Products/655 responded 200 in 2.1884 ms
+
+2026-03-31 10:29:24.794 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000011D] Fetched From Cache
+
+2026-03-31 10:29:24.796 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000011D] HTTP GET /api/Products/655 responded 200 in 2.5037 ms
+
+2026-03-31 10:29:25.338 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000011F] Fetched From Cache
+
+2026-03-31 10:29:25.341 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:0000011F] HTTP GET /api/Products/655 responded 200 in 2.9132 ms
+
+2026-03-31 10:29:54.247 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000121] HTTP GET /api/Products responded 200 in 3.7307 ms
+
+2026-03-31 10:30:10.461 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000123] HTTP GET /api/Products responded 200 in 4.7574 ms
+
+2026-03-31 10:30:16.499 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000125] Fetched from DB
+
+2026-03-31 10:30:25.192 +05:00 [WRN] [ReqId: 0HNKESJIDRG1N:00000125] Resource not found: Product with ID 5555 not found
+
+2026-03-31 10:30:25.199 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000125] HTTP GET /api/Products/5555 responded 404 in 8701.2698 ms
+
+2026-03-31 10:30:31.142 +05:00 [INF] [ReqId: 0HNKESJIDRG1N:00000127] HTTP GET /api/Products responded 200 in 3.5288 ms
+
+2026-03-31 10:34:02.605 +05:00 [INF] [ReqId: ] Now listening on: https://localhost:7162
+
+2026-03-31 10:34:02.646 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-03-31 10:34:02.701 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-03-31 10:34:02.704 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-03-31 10:34:02.705 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\TEMP\template-webapi\Template.API
+
+2026-03-31 10:34:05.929 +05:00 [WRN] [ReqId: 0HNKESSFNPBSJ:00000001] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+
+2026-03-31 10:34:07.162 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000001] HTTP GET /api/Products responded 200 in 2005.1936 ms
+
+2026-03-31 10:34:07.161 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000003] HTTP GET /api/Products responded 200 in 355.5139 ms
+
+2026-03-31 10:34:08.439 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000005] HTTP GET /api/Products responded 200 in 96.5405 ms
+
+2026-03-31 10:34:09.035 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000007] HTTP GET /api/Products responded 200 in 5.3675 ms
+
+2026-03-31 10:34:10.627 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000009] HTTP GET /api/Products responded 200 in 4.8852 ms
+
+2026-03-31 10:34:13.911 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:0000000B] HTTP GET /api/Products responded 200 in 4.4502 ms
+
+2026-03-31 10:34:15.301 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:0000000D] HTTP GET /api/Products responded 200 in 5.1225 ms
+
+2026-03-31 10:34:16.137 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:0000000F] HTTP GET /api/Products responded 200 in 4.4273 ms
+
+2026-03-31 10:34:17.211 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000011] HTTP GET /api/Products responded 200 in 3.9995 ms
+
+2026-03-31 10:34:24.430 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000013] HTTP GET /api/Products responded 200 in 6.8609 ms
+
+2026-03-31 10:34:45.141 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000015] Fetched from DB
+
+2026-03-31 10:34:45.194 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000015] HTTP GET /api/Products/364 responded 200 in 69.3926 ms
+
+2026-03-31 10:35:33.636 +05:00 [INF] [ReqId: 0HNKESSFNPBSK:00000001] Fetched From Cache
+
+2026-03-31 10:35:33.644 +05:00 [INF] [ReqId: 0HNKESSFNPBSK:00000001] HTTP GET /api/Products/364 responded 200 in 8.0582 ms
+
+2026-03-31 10:36:22.351 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000017] Fetched from DB
+
+2026-03-31 10:36:22.359 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000017] HTTP GET /api/Products/364 responded 200 in 8.7886 ms
+
+2026-03-31 10:36:30.005 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000019] Fetched from DB
+
+2026-03-31 10:36:30.010 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000019] HTTP GET /api/Products/365 responded 200 in 5.1723 ms
+
+2026-03-31 10:38:50.981 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:0000001B] HTTP GET /api/Products responded 200 in 10.0230 ms
+
+2026-03-31 10:39:05.233 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:0000001D] HTTP GET /api/Products responded 200 in 4.8314 ms
+
+2026-03-31 10:39:18.490 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:0000001F] HTTP GET /api/Products responded 200 in 5.1723 ms
+
+2026-03-31 10:39:19.761 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000021] HTTP GET /api/Products responded 200 in 4.6739 ms
+
+2026-03-31 10:39:21.625 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000023] HTTP GET /api/Products responded 200 in 4.8729 ms
+
+2026-03-31 10:39:23.297 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000025] HTTP GET /api/Products responded 200 in 5.0529 ms
+
+2026-03-31 10:41:43.447 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000027] HTTP GET /api/Products responded 200 in 10.6047 ms
+
+2026-03-31 10:41:57.566 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000029] Fetched from DB
+
+2026-03-31 10:41:57.571 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000029] HTTP GET /api/Products/555 responded 200 in 5.5766 ms
+
+2026-03-31 10:42:38.147 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:0000002B] HTTP GET /api/Products responded 200 in 5.9067 ms
+
+2026-03-31 10:42:41.208 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:0000002D] HTTP GET /api/Products responded 200 in 3.4396 ms
+
+2026-03-31 10:42:54.125 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:0000002F] HTTP GET /api/Products responded 200 in 17.0021 ms
+
+2026-03-31 10:42:57.353 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000031] HTTP GET /api/Products responded 200 in 4.4916 ms
+
+2026-03-31 10:43:09.348 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000033] HTTP GET /api/Products responded 200 in 7.5224 ms
+
+2026-03-31 10:43:16.357 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000035] Fetched from DB
+
+2026-03-31 10:43:16.364 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000035] HTTP GET /api/Products/612 responded 200 in 7.7165 ms
+
+2026-03-31 10:45:01.442 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000037] HTTP GET /api/Products responded 200 in 39.7768 ms
+
+2026-03-31 10:45:39.668 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000039] HTTP GET /api/Products responded 200 in 49.6347 ms
+
+2026-03-31 10:45:40.118 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:0000003B] HTTP GET /api/Products responded 200 in 3.5136 ms
+
+2026-03-31 10:45:40.610 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:0000003D] HTTP GET /api/Products responded 200 in 3.7847 ms
+
+2026-03-31 10:45:41.160 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:0000003F] HTTP GET /api/Products responded 200 in 3.8840 ms
+
+2026-03-31 10:45:41.642 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000041] HTTP GET /api/Products responded 200 in 4.0554 ms
+
+2026-03-31 10:45:42.138 +05:00 [INF] [ReqId: 0HNKESSFNPBSJ:00000043] HTTP GET /api/Products responded 200 in 6.9805 ms
+
+2026-03-31 12:04:28.088 +05:00 [INF] [ReqId: ] Now listening on: http://localhost:5217
+
+2026-03-31 12:04:28.131 +05:00 [INF] [ReqId: ] Application started. Press Ctrl+C to shut down.
+
+2026-03-31 12:04:28.133 +05:00 [INF] [ReqId: ] Hosting environment: Development
+
+2026-03-31 12:04:28.135 +05:00 [INF] [ReqId: ] Content root path: C:\Users\MAdnan\Desktop\tstt\New folder\template-webapi\template.api
+
+2026-03-31 12:05:54.831 +05:00 [INF] [ReqId: 0HNKEUFPO5L5Q:00000001] HTTP GET /api/Flights/search responded 400 in 80.0350 ms
+
+2026-03-31 12:06:23.220 +05:00 [INF] [ReqId: 0HNKEUFPO5L5Q:00000002] HTTP GET /api/Flights/search responded 200 in 862.6278 ms
+
+2026-03-31 12:07:12.129 +05:00 [INF] [ReqId: 0HNKEUFPO5L5Q:00000003] HTTP GET /api/Flights/search responded 200 in 4047.5155 ms
+
